@@ -1,4 +1,8 @@
-# ArmourXSports POS releases
+<p align="center">
+  <img src="assets/armourxsports-logo.png" alt="ArmourXSports" width="304">
+</p>
+
+# POS releases
 
 This public repository contains Windows installer artifacts and automatic-update metadata for ArmourXSports POS. Application source code and operational credentials are not published here.
 
